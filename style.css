@@ -41,7 +41,7 @@
 .see-our-menu-btn {
     color: #ffff;
     text-decoration: none;
-    background-color: #6B5444;
+    background-color: #4e4337;
     padding: 10px 12px;
     border: 4px solid #ffff;
     border-radius: 40px;
@@ -136,6 +136,8 @@
     padding: 20px;
     background-color: #FFFF;
     overflow: scroll;
+    
+    
 }
 
 .comment-section-box {
@@ -146,10 +148,12 @@
     border-left: 4px solid #C8742F;
     border-radius: 10px;
     margin-bottom: 20px;
-    padding-top: 30px;
+    padding-top: 15px;
+    
 }
 
 .visit-us-section {
+    padding-top: 20px;
     width: 100%;
     height: 350px;
     background-color: #C8742F;
@@ -158,11 +162,23 @@
 
 .visit-us-box {
     display: inline-block;
+    border-radius: 20px;
     vertical-align: middle;
     width: 300px;
-    height: 250px;
-    background-color: #FFFAF3;
+    height: 180px;
+    background-color: #fdfde6;
     margin-right: 30px;
+    border: 4px solid #e9a03a;
+    
+    
+}
+.visit-us-descr{
+    display: inline-block;
+    background-color: #F5C16C;
+    border-radius: 60%;
+    margin-top: 15px;
+    margin-bottom: 20px;
+    text-align: center;
 }
 
 .footer-section {
